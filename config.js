@@ -1,1 +1,1 @@
-export const VERSION='1.0 Alpha 1'; export const DB_NAME='quicken-mobile-private-alpha1'; export const SCHEMA_VERSION=1; export const ITERATIONS=600000; export const LOCK_MS=300000; export const MIN_PASSWORD=12;
+export const VERSION='1.0 Alpha 2';export const DB_NAME='quicken-mobile-private-alpha2';export const ITERATIONS=600000;export const LOCK_MS=300000;
